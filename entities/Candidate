@@ -1,0 +1,94 @@
+{
+  "name": "Candidate",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "title": "Full Name"
+    },
+    "phone": {
+      "type": "string",
+      "title": "Phone Number"
+    },
+    "district": {
+      "type": "string",
+      "title": "District"
+    },
+    "preferred_language": {
+      "type": "string",
+      "enum": [
+        "kannada",
+        "hindi",
+        "english"
+      ],
+      "title": "Preferred Language"
+    },
+    "skill_category": {
+      "type": "string",
+      "enum": [
+        "blue_collar",
+        "polytechnic",
+        "semi_skilled"
+      ],
+      "title": "Skill Category"
+    },
+    "skill_trade": {
+      "type": "string",
+      "title": "Skill / Trade"
+    },
+    "photo_url": {
+      "type": "string",
+      "title": "Photo URL"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "registered",
+        "interview_pending",
+        "interview_completed",
+        "assessed"
+      ],
+      "title": "Status",
+      "default": "registered"
+    },
+    "fitment_category": {
+      "type": "string",
+      "enum": [
+        "job_ready",
+        "requires_training",
+        "requires_verification",
+        "low_confidence",
+        "suspected_fraud"
+      ],
+      "title": "Fitment Category"
+    },
+    "overall_score": {
+      "type": "number",
+      "title": "Overall Score"
+    },
+    "integrity_score": {
+      "type": "number",
+      "title": "Integrity Score"
+    },
+    "duplicate_flag": {
+      "type": "boolean",
+      "title": "Duplicate Flag",
+      "default": false
+    },
+    "ai_summary": {
+      "type": "string",
+      "title": "AI Summary"
+    },
+    "interview_id": {
+      "type": "string",
+      "title": "Interview ID"
+    }
+  },
+  "required": [
+    "full_name",
+    "phone",
+    "district",
+    "preferred_language",
+    "skill_category"
+  ]
+}

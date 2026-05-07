@@ -1,0 +1,64 @@
+{
+  "name": "IntegrityFlag",
+  "type": "object",
+  "properties": {
+    "candidate_id": {
+      "type": "string",
+      "title": "Candidate ID"
+    },
+    "candidate_name": {
+      "type": "string",
+      "title": "Candidate Name"
+    },
+    "interview_id": {
+      "type": "string",
+      "title": "Interview ID"
+    },
+    "flag_type": {
+      "type": "string",
+      "enum": [
+        "duplicate_phone",
+        "duplicate_name",
+        "impersonation_suspected",
+        "low_quality_responses",
+        "inconsistent_answers",
+        "repeated_attempt",
+        "suspicious_pattern"
+      ],
+      "title": "Flag Type"
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "title": "Severity"
+    },
+    "details": {
+      "type": "string",
+      "title": "Details"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "under_review",
+        "resolved",
+        "dismissed"
+      ],
+      "title": "Status",
+      "default": "open"
+    },
+    "admin_notes": {
+      "type": "string",
+      "title": "Admin Notes"
+    }
+  },
+  "required": [
+    "candidate_id",
+    "flag_type",
+    "severity"
+  ]
+}

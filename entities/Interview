@@ -1,0 +1,116 @@
+{
+  "name": "Interview",
+  "type": "object",
+  "properties": {
+    "candidate_id": {
+      "type": "string",
+      "title": "Candidate ID"
+    },
+    "candidate_name": {
+      "type": "string",
+      "title": "Candidate Name"
+    },
+    "language": {
+      "type": "string",
+      "title": "Language"
+    },
+    "skill_category": {
+      "type": "string",
+      "title": "Skill Category"
+    },
+    "questions": {
+      "type": "array",
+      "title": "Questions",
+      "items": {
+        "type": "string"
+      }
+    },
+    "responses": {
+      "type": "array",
+      "title": "Responses",
+      "items": {
+        "type": "string"
+      }
+    },
+    "response_scores": {
+      "type": "array",
+      "title": "Response Scores",
+      "items": {
+        "type": "number"
+      }
+    },
+    "response_feedback": {
+      "type": "array",
+      "title": "Response Feedback",
+      "items": {
+        "type": "string"
+      }
+    },
+    "transcript": {
+      "type": "string",
+      "title": "Full Transcript"
+    },
+    "video_url": {
+      "type": "string",
+      "title": "Video Recording URL"
+    },
+    "relevance_score": {
+      "type": "number",
+      "title": "Relevance Score"
+    },
+    "communication_score": {
+      "type": "number",
+      "title": "Communication Score"
+    },
+    "skill_confidence_score": {
+      "type": "number",
+      "title": "Skill Confidence Score"
+    },
+    "face_visibility_score": {
+      "type": "number",
+      "title": "Face Visibility Score"
+    },
+    "audio_clarity_score": {
+      "type": "number",
+      "title": "Audio Clarity Score"
+    },
+    "overall_score": {
+      "type": "number",
+      "title": "Overall Score"
+    },
+    "fitment_category": {
+      "type": "string",
+      "title": "Fitment Category"
+    },
+    "integrity_flags": {
+      "type": "array",
+      "title": "Integrity Flags",
+      "items": {
+        "type": "string"
+      }
+    },
+    "duplicate_detected": {
+      "type": "boolean",
+      "title": "Duplicate Detected",
+      "default": false
+    },
+    "ai_summary": {
+      "type": "string",
+      "title": "AI Summary"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "in_progress",
+        "completed",
+        "flagged"
+      ],
+      "title": "Status"
+    }
+  },
+  "required": [
+    "candidate_id",
+    "language",
+    "skill_category"
+  ]
+}
